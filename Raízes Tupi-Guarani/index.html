@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raízes Tupi-Guarani</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <nav class="navbar">
+    <div class="logo">Raízes Tupi-Guarani</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="historia.html">História</a></li>
+      <li><a href="arte.html">Arte e Tradição</a></li>
+      <li><a href="vozes.html">Vozes e Liderança</a></li>
+    </ul>
+  </nav>
+
+  <!-- hero section -->
+ <section class="hero">
+  <div class="hero-content">
+    <p class="hero-tag">Guia Cultural</p>
+
+    <h1>Raízes Tupi-Guarani</h1>
+
+    <p>
+      Um guia cultural sobre a história, as tradições e a resistência
+      dos povos Tupi-Guarani no Brasil.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#sobre" class="btn">Explorar cultura</a>
+      <a href="historia.html" class="btn btn-outline">Conhecer história</a>
+    </div>
+  </div>
+</section>
+
+<!-- sobre os tupi-->
+<section class="sobre fade-in-scroll" id="sobre">
+  <div class="sobre-content">
+    <h2>Quem são os Tupi-Guarani?</h2>
+
+    <p>
+      Os povos Tupi-Guarani fazem parte de uma das grandes famílias indígenas
+      do Brasil. Sua cultura está presente na língua, nos costumes, na relação
+      com a natureza e em diversas tradições que influenciaram a formação da
+      identidade brasileira.
+    </p>
+
+    <p>
+      Mesmo após séculos de mudanças, conflitos e resistência, muitos grupos
+      Tupi-Guarani continuam mantendo vivas suas línguas, memórias, práticas
+      culturais e formas de organização comunitária.
+    </p>
+  </div>
+</section>
+
+<section class="curiosidades">
+  <div class="curiosidades-content">
+    <h2>Curiosidades Tupi-Guarani</h2>
+
+    <details>
+      <summary>Influência na língua portuguesa</summary>
+      <p>
+        Muitas palavras usadas no Brasil têm origem indígena, especialmente
+        do tronco Tupi, como abacaxi, pipoca, jacaré, arara e mandioca.
+      </p>
+    </details>
+
+    <details>
+      <summary>Relação com a natureza</summary>
+      <p>
+        Para muitos povos indígenas, a natureza não é apenas um recurso,
+        mas parte essencial da vida, da espiritualidade e da organização da comunidade.
+      </p>
+    </details>
+
+    <details>
+      <summary>Resistência cultural</summary>
+      <p>
+        Apesar de séculos de violência, apagamento e preconceito, muitos povos
+        Tupi-Guarani continuam preservando suas línguas, tradições e memórias.
+      </p>
+    </details>
+  </div>
+</section>
+<section class="destaques">
+
+  <h2>Conheça Mais</h2>
+
+  <div class="cards-container">
+
+    <div class="card">
+      <h3>📜 História</h3>
+      <p>
+        Descubra a origem dos povos Tupi-Guarani e sua trajetória de resistência.
+      </p>
+      <a href="historia.html">Saiba mais</a>
+    </div>
+
+    <div class="card">
+      <h3>🎨 Arte e Tradição</h3>
+      <p>
+        Conheça pinturas corporais, artesanato, músicas e danças tradicionais.
+      </p>
+      <a href="arte.html">Explorar</a>
+    </div>
+
+    <div class="card">
+      <h3>🗣️ Vozes e Lideranças</h3>
+      <p>
+        Conheça líderes e personalidades que mantêm viva a cultura indígena.
+      </p>
+      <a href="vozes.html">Conhecer</a>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="galeria">
+  <h2>Galeria Cultural</h2>
+
+  <div class="carrossel">
+    <button class="carrossel-btn prev">&#10094;</button>
+
+    <div class="carrossel-imagens">
+      <img src="img/aldeia.jpg.jpg" class="slide ativo" alt="Aldeia indígena">
+      <img src="img/pintura.jpg.jpg" class="slide" alt="Pintura corporal indígena">
+      <img src="img/lider.jpg" class="slide" alt="Liderança indígena">
+    </div>
+
+    <button class="carrossel-btn next">&#10095;</button>
+  </div>
+</section>
+
+<script>
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target); 
+      }
+    });
+  }, {
+    threshold: 0.15 
+  });
+
+  const hiddenElements = document.querySelectorAll('.fade-in-scroll');
+  hiddenElements.forEach((el) => observer.observe(el));
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
